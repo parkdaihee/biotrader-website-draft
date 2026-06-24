@@ -321,3 +321,14 @@ footer{background:var(--grey);padding:54px 0 30px;}
 .q-note{font-size:12px;color:var(--ink-soft);margin-top:12px;text-align:center;}
 .q-thanks{background:#fff;border:1px solid var(--line);border-radius:14px;padding:40px 30px;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.06);}
 @media(max-width:860px){.quote-grid{grid-template-columns:1fr;}.field-row{grid-template-columns:1fr;}}
+
+/* 히어로 사진을 오른쪽 끝까지 꽉 채우기 */
+.hero-full{position:relative;overflow:hidden;}
+.hero-full .hero-grid{padding:80px 24px;}
+.hero-full .hero-text{max-width:520px;}
+.hero-photo{position:absolute;top:0;right:0;bottom:0;width:50%;}
+.hero-photo img{width:100%;height:100%;object-fit:cover;display:block;}
+@media(max-width:860px){
+  .hero-photo{position:static;width:100%;height:260px;margin-top:24px;}
+  .hero-full .hero-grid{padding:48px 24px;}
+}
