@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inventory — BioTrader</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="../index.html" class="logo">BioTrader</a>
+      <nav class="nav-menu">
+
+        <div class="has-drop">
+          <a href="overview.html">Tour</a>
+          <div class="dropdown">
+            <a href="overview.html" class="drop-item"><span class="ico">📅</span><span><strong>Overview</strong><small>See how everything fits together for your lab</small></span></a>
+            <a href="inventory.html" class="drop-item"><span class="ico">🧪</span><span><strong>Inventory</strong><small>Track every detail of every supply you hold</small></span></a>
+            <a href="requests.html" class="drop-item"><span class="ico">📋</span><span><strong>Requests</strong><small>Streamline ordering, procurement, and delivery tracking</small></span></a>
+            <a href="shop.html" class="drop-item"><span class="ico">🛒</span><span><strong>Shop</strong><small>Browse and buy products from brands you trust</small></span></a>
+            <a href="integrations.html" class="drop-item"><span class="ico">🔗</span><span><strong>Integrations</strong><small>Connect with thousands of tools you already use</small></span></a>
+          </div>
+        </div>
+
+        <div class="has-drop">
+          <a href="plans.html">Pricing</a>
+          <div class="dropdown">
+            <a href="plans.html" class="drop-item"><span class="ico">💳</span><span><strong>Plans &amp; Pricing</strong><small>Find the plan that fits your team</small></span></a>
+            <a href="compare.html" class="drop-item"><span class="ico">📊</span><span><strong>Compare Plans</strong><small>See what each plan includes</small></span></a>
+            <a href="quote.html" class="drop-item"><span class="ico">📨</span><span><strong>Request a Quote</strong><small>Get pricing tailored to your lab</small></span></a>
+          </div>
+        </div>
+
+        <div class="has-drop">
+          <a href="distributors.html">Suppliers</a>
+          <div class="dropdown">
+            <a href="distributors.html" class="drop-item"><span class="ico">🚚</span><span><strong>Distributor Directory</strong><small>Find distribution partners across the industry</small></span></a>
+            <a href="become-supplier.html" class="drop-item"><span class="ico">🤝</span><span><strong>Become a Supplier</strong><small>Reach more labs by partnering with us</small></span></a>
+          </div>
+        </div>
+
+        <div class="has-drop">
+          <a href="resources.html">Resources</a>
+          <div class="dropdown right">
+            <a href="resources.html" class="drop-item"><span class="ico">📚</span><span><strong>Resource Library</strong><small>Briefs, guides, infographics, videos, and webinars</small></span></a>
+            <a href="events.html" class="drop-item"><span class="ico">📅</span><span><strong>Upcoming Events</strong><small>User groups, webinars, and live sessions</small></span></a>
+            <a href="customer-stories.html" class="drop-item"><span class="ico">💬</span><span><strong>Customer Stories</strong><small>See how science teams use the platform</small></span></a>
+            <a href="blog.html" class="drop-item"><span class="ico">📝</span><span><strong>The Blog</strong><small>Notes on lab life and scientific discovery</small></span></a>
+            <a href="roadmap.html" class="drop-item"><span class="ico">🗺️</span><span><strong>Feature Roadmap</strong><small>Explore what we're building next for your lab</small></span></a>
+          </div>
+        </div>
+
+        <div class="has-drop">
+          <a href="life-sciences.html">Sector</a>
+          <div class="dropdown right">
+            <a href="life-sciences.html" class="drop-item"><span class="ico">🚀</span><span><strong>Life Sciences Company</strong><small>For biotechs, CROs, and testing companies</small></span></a>
+            <a href="academic.html" class="drop-item"><span class="ico">💻</span><span><strong>Academic Lab</strong><small>Stretch your budget and simplify procurement</small></span></a>
+            <a href="university.html" class="drop-item"><span class="ico">🏛️</span><span><strong>University Procurement</strong><small>Consolidate spend across research labs</small></span></a>
+          </div>
+        </div>
+
+      </nav>
+      <div class="nav-right">
+        <a href="#" class="login">Login</a>
+        <a href="../index.html#contact" class="btn btn-accent">Request a Free Demo</a>
+        <button class="nav-toggle" aria-label="menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+<!-- 페이지 히어로 -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Inventory</div>
+        <h1>Take control of<br>your inventory</h1>
+        <p>Always know how much you have in stock and where it's kept.</p>
+        <a href="../index.html#contact" class="btn btn-accent">Request a Demo</a>
+      </div>
+      <div class="hero-media">
+        <div class="img-ph">Person photo<br>(replace)</div>
+        <div class="hero-badge"><span class="hb-avatar">J</span><span><strong>Jeff</strong><small>Scientist</small></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tour 탭 바 (Inventory 활성) -->
+  <nav class="subnav">
+    <div class="container">
+      <a href="overview.html">Overview</a>
+      <a href="inventory.html" class="active">Inventory</a>
+      <a href="requests.html">Requests</a>
+      <a href="shop.html">Shop</a>
+      <a href="integrations.html">Integrations</a>
+    </div>
+  </nav>
+
+  <!-- 작동 방식 -->
+  <section class="section">
+    <div class="container ov-intro">
+      <div>
+        <div class="ic">🧪</div>
+        <h2>How it works</h2>
+        <p>Inventory should boost science, not block it. BioTrader is fully customizable, so you can track every key detail for each supply and lab-made material — quantities, locations, expiration alerts, and safety sheets.</p>
+        <p>Your team can even submit order requests straight from inventory, so there's no second-guessing about ordering the right item.</p>
+      </div>
+      <div class="img-ph" style="min-height:240px">Laptop screenshot<br>(replace)</div>
+    </div>
+  </section>
+
+  <!-- 모바일 / 바코드 -->
+  <section class="section grey hi">
+    <div class="container hi-grid">
+      <div class="img-ph" style="min-height:280px">Mobile screenshot<br>(replace)</div>
+      <div>
+        <div class="tag"><span class="dot">✓</span> Mobile</div>
+        <h3>Track stock levels right from your phone.</h3>
+        <ul>
+          <li>Create barcode labels for items in your stockroom.</li>
+          <li>Scan a barcode to find the item instantly.</li>
+          <li>Increase or reduce the amount in stock with a tap.</li>
+        </ul>
+        <a href="roadmap.html" class="eyebrow" style="display:inline-block;margin-top:6px">More coming soon →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 가져오기 -->
+  <section class="section">
+    <div class="container ov-intro">
+      <div>
+        <h2>No need to start over</h2>
+        <p>If your current inventory lives in Excel, Google Sheets, or another database, import it into BioTrader in minutes with the built-in import tool.</p>
+      </div>
+      <div class="img-ph" style="min-height:220px">Import screen<br>(replace)</div>
+    </div>
+  </section>
+
+  <!-- 검색/추가 -->
+  <section class="section grey">
+    <div class="container ov-intro">
+      <div>
+        <h2>Add items without typing everything in</h2>
+        <p>BioTrader hosts catalog data from leading brands. A few clicks adds a product to your inventory, with all its details and product links included.</p>
+      </div>
+      <div class="img-ph" style="min-height:220px">Search screen<br>(replace)</div>
+    </div>
+  </section>
+
+  <!-- 안전자료(SDS) -->
+  <section class="section">
+    <div class="container ov-intro">
+      <div>
+        <h2>Effortless safety-sheet management</h2>
+        <p>Collect, store, and retrieve Safety Data Sheets automatically, so critical chemical-safety information is always at your fingertips.</p>
+        <a href="#" class="eyebrow" style="display:inline-block;margin-top:6px">Learn More →</a>
+      </div>
+      <div class="img-ph" style="min-height:220px">SDS screen<br>(replace)</div>
+    </div>
+  </section>
+
+  <!-- 무엇이든 추적 + 3박스 -->
+  <section class="section grey">
+    <div class="container center">
+      <h2 class="title">Keep track of everything</h2>
+      <p class="lead">Track commercial chemicals and supplies, or lab-made items like plasmids, cell lines, and oligos — whatever your lab needs.</p>
+    </div>
+    <div class="container feature-grid">
+      <div class="box"><div class="ico">🧊</div><h3>Even freezer boxes</h3><p>Create locations and sub-locations for any item, right down to the freezer box.</p></div>
+      <div class="box"><div class="ico">🔎</div><h3>Advanced search &amp; filters</h3><p>Stop hunting around the lab — find the exact item you need, fast.</p></div>
+      <div class="box"><div class="ico">🔒</div><h3>Editing privileges</h3><p>Let everyone update stock, or restrict edits to lab admins only.</p></div>
+    </div>
+  </section>
+
+  <!-- 후기(어두운 띠) -->
+  <section class="dark">
+    <div class="container dark-grid">
+      <div class="img-ph">Photo</div>
+      <div class="dq">
+        <p>“We keep all our plasmids, cell lines, and stocks on BioTrader. It's easy to search, find what we need, and get back to the experiment.”</p>
+        <span>Principal Investigator</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="container">
+      <h2>Always know what you have and where it's located</h2>
+      <p>Join thousands of scientists who keep better tabs on their inventory.</p>
+      <div class="actions">
+        <a href="../index.html#contact" class="btn btn-accent">Request a Demo</a>
+        <a href="requests.html" class="btn btn-blue">Continue Tour</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container foot-grid">
+      <div>
+        <div class="foot-logo">BioTrader</div>
+        <p class="desc">support@biotrader.co.kr<br>1-800-000-0000</p>
+        <div class="social"><i>f</i><i>X</i><i>in</i><i>▶</i></div>
+      </div>
+      <div><h4>Learn About Us</h4><ul><li><a href="overview.html">About</a></li><li><a href="plans.html">Pricing</a></li><li><a href="overview.html">Tour</a></li><li><a href="distributors.html">Suppliers</a></li></ul></div>
+      <div><h4>Support</h4><ul><li><a href="resources.html">Knowledge Base</a></li><li><a href="events.html">Events</a></li><li><a href="blog.html">Blog</a></li><li><a href="../index.html#contact">Contact</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="#">Terms of Service</a></li><li><a href="#">Privacy Policy</a></li><li><a href="#">Security</a></li></ul></div>
+    </div>
+    <div class="container"><div class="copyright">© 2026 BioTrader. All rights reserved.</div></div>
+  </footer>
+  <script>
+    const t=document.querySelector('.nav-toggle'),m=document.querySelector('.nav-menu');
+    t.addEventListener('click',()=>{const o=m.style.display==='flex';m.style.cssText=o?'':'display:flex;flex-direction:column;position:absolute;top:62px;left:0;right:0;background:#fff;padding:16px 24px;border-bottom:1px solid var(--line);gap:14px';});
+  </script>
+</body>
+</html>
